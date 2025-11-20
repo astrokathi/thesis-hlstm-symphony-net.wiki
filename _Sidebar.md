@@ -1,6 +1,7 @@
 # Navigation
 
 - **H-LSTM Thesis Documentation**
+  - [Setup](Setup)
   - [Dataset](Dataset)
   - [Model Architecture (Model.py)](Model)
   - [Training Process (Trainer.py)](Trainer)
